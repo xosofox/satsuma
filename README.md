@@ -1,6 +1,6 @@
 # Satsuma
 
-Sis is Tshurman for "The Zoomer" - said with the thickest German accent possible.
+Sis is Tshurman for "The Zoomer" - said with the thickest German accent possible...
 
 You can make HTML objects zoom and pan and drag and pinch - dependency-free, for any HTML, images and SVG inside a viewport.
 
